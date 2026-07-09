@@ -1,0 +1,1 @@
+This is an ecommerce project build using reactjs and nodejs backend
